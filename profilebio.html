@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #e6f2f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .card {
+      background: #fff;
+      width: 450px;   /* bigger width */
+      padding: 30px;  /* more padding */
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+    }
+
+    .card img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+    }
+
+    .card h2 {
+      margin: 15px 0 10px;
+      font-size: 28px;
+      color: #333;
+    }
+
+    .card p {
+      margin: 12px 0;   /* spacing between paragraphs */
+      color: #555;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: #00bcd4;
+      color: #fff;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #0097a7;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="bio1.jpeg" alt="Profile Photo">
+    <h2>DEEPA</h2>
+    <p><b>Role:</b> Student & Web Developer</p>
+    <p><b>Email:</b> bhanu.deepa@gmail.com</p>
+    <p><b>Skills:</b> HTML, CSS, JavaScript, Python</p>
+    <p><b>Location:</b> India</p>
+    <a href="resume.html" class="btn">More Info</a>
+  </div>
+</body>
+</html>
+
